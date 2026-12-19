@@ -1,0 +1,17 @@
+Clevo SubsystemIDs
+
+0876 = P870KM with GTX1080
+0879 = P870TM with ?RTX2080?
+7507 = P751DM2 with GTX1070
+7509 = P751TM1 with ?GTX1060?
+7510 = P751TM1 with GTX1070/GTX1080/RTX2070 . ?And RTX2080?
+7511 =
+7705 = p775dm2/3 with GTX1080 
+7709 = P775TM1 with ?GTX1060/GTX1070/RTX2070?
+7710 = p775tm1 with RTX2080/GTX1080
+???? = X170SM with RTX2070S
+7714 = X170SM with RTX2080S
+7715 = X170KM with RTX3080
+
+::: Écart avec une version antérieure de ces notes (valeur à vérifier) :::
+7709 = P775TM1 with ?what?GTX1080?RTX2070?   (version antérieure : GTX1080 y figurait)

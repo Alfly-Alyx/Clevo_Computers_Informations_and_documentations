@@ -1,0 +1,43 @@
+P775TM : 100 (charge combinée à 98°C) à 120W (charge solo à 90°C)
+
+i9-9900K peut faire max 4.2GHZ à 95°C à 105W (avec charge GPU) 5GHZ normalement
+
+
+P751TM : 90 (charge combinée à 98°C) à 120W (charge solo à 90°C) -------- verifié par tests
+Idéal 9700
+TAU 28 à 45 secondes (max 56 s si tu veux plus agressif)
+
+
+
+Fréquence max à power package suivant les modèles (nonK/K)
+
+recherche la frequence max que peut tenir en continu un i7-7700 pour 100W max 4.4
+
+recherche la frequence max que peut tenir en continu un i7-9700 pour 120W max 4.5 (hors tension de boost*)
+recherche la frequence max que peut tenir en continu un i7-9700 pour 100W max 4.2 (hors tension de boost*)
+recherche la frequence max que peut tenir en continu un i7-9700 pour 95W max 4.0 (hors tension de boost*)
+recherche la frequence max que peut tenir en continu un i7-9700 pour 90W max 3.9 (hors tension de boost*)
+
+recherche la frequence max que peut tenir en continu un i9-9900 pour 105W max 4.2 (avec charge GPU)
+
+power package necessaire pour exploiter un K par rapport à un non K :
+Pmax d'un 7700K 100W (si 5.0Ghz alors 180)
+Pmax d'un 9700K 140W@4.6 (si 5.0Ghz alors 200W)
+Pmax d'un 9900K 180W@4.7 (si 5.1Ghz alors 230W)
+
+
+Remarqué :
+* Lors du boost, la tension vcore est reduite pendant un temps, puis elle revient à une valeur normal alors que le cpu est toujours en PL2
+
+
+::: Consommation des CPU sur PC de bureau (sans limite de puissance) :::
+
+Attention : ces valeurs concernent des PC de bureau sans limite de puissance (PL1/PL2 illimités). Dans un P7xx ou un P870, l'alimentation, le VRM et le refroidissement limitent bien avant ces valeurs (voir les mesures sur P751TM/P775TM plus haut).
+
+i7-9700K non overclocké : consomme régulièrement entre 130 W et 180 W pour maintenir sa fréquence Turbo maximale sur tous les cœurs (4,6 GHz).
+
+i9-9900K non overclocké : consomme en réalité entre 160 W et 210 W de manière continue pour ne pas brider ses performances.
+
+i7-9700T : en pleine charge continue, consommerait entre 65 W et 75 W pour maintenir sa fréquence de boost maximale sur tous les cœurs (à vérifier : son TDP officiel est de 35 W).
+
+i7-9700 : lors d'une charge intensive continue (rendu vidéo, stress-test), consomme entre 100 W et 115 W sans limite pour maintenir sa fréquence maximale sur tous les cœurs à 4,5 GHz.
