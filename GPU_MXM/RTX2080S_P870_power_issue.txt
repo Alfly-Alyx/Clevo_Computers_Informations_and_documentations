@@ -1,6 +1,0 @@
-Problème de puissance de la RTX 2080 Super dans les P870 (source : ViktorV)
-
-In addition to modifying the driver for rtx2080super, you will encounter the problem of laptop crashes when the video card is running at maximum performance.
-The problem lies in the fact that they cannot withstand the load of 200w + vrm of the video card itself, since the power management system of the video card in the p870 series does not correctly manage the load of this video card (keeps the tdp of the card constantly outside the limit of 200w) which leads to DrMOS overheating and emergency shutdown. The solution is to replace DrMOS video cards with more powerful ones. After replacing DrMOS, the card no longer crashes and can withstand a load of 240w tdp.  (ViktorV)
-
-Note : la référence des DrMOS de remplacement n'est pas indiquée.
