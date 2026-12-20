@@ -1,8 +1,8 @@
 # Clevo – Informations et documentations
 
-*[English version](README.en.md)*
+*English: reference material for modding and repairing modular Clevo laptops (MXM GPU, socketed CPU), mainly the P7xxDM/TM, P7xxZM and P870 series: service manuals, part numbers, screen panels, BIOS/VBIOS chip references, software and Realtek audio drivers. Notes are mostly in French, file names in English.*
 
-Ce dépôt rassemble des informations pour modifier et réparer les portables Clevo modulaires, avec GPU MXM et CPU sur socket. Les notes `.txt` sont surtout en français, quelques-unes en anglais ; les noms de fichiers sont en anglais. L'essentiel du contenu a été collecté sur Internet (forums, ManualsLib, revendeurs) et conservé ici pour qu'il ne disparaisse pas.
+Ce dépôt rassemble des informations pour modifier et réparer les portables Clevo modulaires, avec GPU MXM et CPU sur socket. Les notes `.txt` sont surtout en français, quelques-unes en anglais ; les noms de fichiers sont en anglais. L'essentiel du contenu a été collecté sur Internet (forums, ManualsLib, revendeurs).
 
 Les BIOS et VBIOS modifiés, ainsi que les outils de flash, se trouvent dans les dépôts [Clevo_BIOS](https://github.com/Alfly-Alyx/Clevo_BIOS) et [Clevo_Vbios](https://github.com/Alfly-Alyx/Clevo_Vbios).
 
@@ -10,7 +10,7 @@ Les BIOS et VBIOS modifiés, ainsi que les outils de flash, se trouvent dans les
 
 | Série | Modèles | Contenu |
 |---|---|---|
-| P7xxDM/TM | P750DM, P751DM2, P770DM, P775DM2, P751TM, P775TM | Manuels de service, manuel utilisateur, références de pièces, photos, raccourcis |
+| P7xxDM/TM | P750DM, P751DM2, P770DM, P775DM2, P751TM, P775TM | Manuels de service (P750DM, P770DM, P775DM2, P775TM), manuel utilisateur P7xxTM1, références de pièces, réglages CPU, photos |
 | P7xxZM | P750ZM, P770ZM | Manuels de service |
 | P870 | P870DM, P870KM, P870TM | Manuels de service (DM, KM), compatibilité CPU/GPU/chipset, photos |
 
@@ -55,14 +55,14 @@ BIOS_VBIOS_EC_Chips/         Références et tensions des puces SPI, codes de ve
 Software/
   Community_Windows/         ClevoFanControl, ClevoRGBControl, ClevoLEDKeyboardControl, LED Manager
   Obsidian/                  Logiciels Obsidian (serveur d'activation hors service)
-#.Realtek_Audio_Drivers/     Pilotes audio Realtek, un dossier par version
+#.Realtek_Audio_Drivers/     Pilotes audio Realtek (dossiers par version, 2 installateurs .exe)
 ```
 
 Les manuels de service sont découpés en 6 fichiers par modèle, nommés `Modèle-Thème.pdf` : Preface, Introduction, Disassembly, Part_List, Schematics, BIOS. Le schéma électrique est donc dans `Modèle-Schematics.pdf`.
 
 ## Télécharger le dépôt
 
-Le dépôt pèse environ 3,9 Go, dont 3,3 Go de pilotes Realtek et 390 Mo de logiciels.
+Une fois extrait, le dépôt occupe environ 3,9 Go sur le disque, dont 3,3 Go de pilotes Realtek et 390 Mo de logiciels. Le téléchargement est plus léger (environ 1 Go selon GitHub), car les pilotes se compressent bien.
 
 Deux installateurs Realtek (`8186.exe`, `R283.exe`) sont stockés avec [Git LFS](https://git-lfs.com). Sans Git LFS, ces deux fichiers ne sont que des pointeurs de quelques octets. Installez-le avant de cloner :
 
@@ -83,18 +83,16 @@ Pour un seul fichier, le bouton « Download raw file » de GitHub suffit.
 
 ## Avertissement
 
-Ces informations viennent de sources diverses et ne sont pas toutes vérifiées. Les fichiers qui contiennent des hypothèses le signalent (par exemple les suffixes de version BIOS). Flasher un BIOS, un VBIOS ou un EC, ou changer de CPU ou de GPU, peut rendre le portable inutilisable. Vérifiez la tension de la puce avant de brancher un programmateur : certaines puces sont en 1,8 V.
+Ces informations viennent de sources diverses et ne sont pas toutes vérifiées : certaines notes contiennent des hypothèses, marquées par « ? » (suffixes de version BIOS, SubsystemID). Flasher un BIOS, un VBIOS ou un EC, ou changer de CPU ou de GPU, peut rendre le portable inutilisable. Vérifiez la tension de la puce avant de brancher un programmateur : certaines puces sont en 1,8 V.
 
-Ce dépôt n'est affilié ni à Clevo ni aux revendeurs cités. Les manuels et logiciels restent la propriété de leurs auteurs.
+## Sources
 
-## Sources et remerciements
-
-Manuels de service : ManualsLib et XMG. Tableau des écrans : Eurocom. Informations communautaires : ViktorV (RTX 2080 Super dans le P870), MrFoxRox (codes de version BIOS), Cicichen (radiateurs MXM RTX 40). Les logiciels de `Software/Community_Windows` sont l'œuvre de leurs auteurs respectifs.
+Manuels de service : ManualsLib et XMG. Tableau des écrans : Eurocom. Informations communautaires : ViktorV (RTX 2080 Super dans le P870), MrFoxRox (codes de version BIOS). Le vendeur eBay des radiateurs MXM RTX 40 (Cicichen) est indiqué dans `GPU_MXM/Cooling/Heatsink_RTX40xx.txt`.
 
 ## Contribuer
 
 Les pull requests sont les bienvenues : références de pièces, photos de démontage, compatibilités testées, manuels manquants. Quelques conventions :
 
 - noms de fichiers et de dossiers en anglais, sans espaces si possible ;
-- une note par sujet, au format `.txt`, en précisant la source et ce qui a été testé ou non ;
+- dans les notes, préciser la source et ce qui a été testé ou non ;
 - un manuel de service se range dans `Models/<Série>/Service_Manuals/<Modèle>/`, découpé selon les 6 thèmes ci-dessus.
