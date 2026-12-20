@@ -1,77 +1,77 @@
-# Clevo – Information and documentation
+# Clevo – Informations et documentations
 
-*[Version française](README.fr.md)*
+*[English version](README.en.md)*
 
-Reference material for modding and repairing modular Clevo laptops, with MXM GPUs and socketed CPUs. Most of the content was collected from the web (forums, ManualsLib, resellers) and is kept here so it does not disappear. File names are in English. The `.txt` notes are mostly in French, a few in English.
+Ce dépôt rassemble des informations pour modifier et réparer les portables Clevo modulaires, avec GPU MXM et CPU sur socket. Les notes `.txt` sont surtout en français, quelques-unes en anglais ; les noms de fichiers sont en anglais. L'essentiel du contenu a été collecté sur Internet (forums, ManualsLib, revendeurs) et conservé ici pour qu'il ne disparaisse pas.
 
-Modded BIOS and VBIOS files, and flashing tools, are in the [Clevo_BIOS](https://github.com/Alfly-Alyx/Clevo_BIOS) and [Clevo_Vbios](https://github.com/Alfly-Alyx/Clevo_Vbios) repositories.
+Les BIOS et VBIOS modifiés, ainsi que les outils de flash, se trouvent dans les dépôts [Clevo_BIOS](https://github.com/Alfly-Alyx/Clevo_BIOS) et [Clevo_Vbios](https://github.com/Alfly-Alyx/Clevo_Vbios).
 
-## Covered models
+## Modèles couverts
 
-| Series | Models | Content |
+| Série | Modèles | Contenu |
 |---|---|---|
-| P7xxDM/TM | P750DM, P751DM2, P770DM, P775DM2, P751TM, P775TM | Service manuals, user manual, part numbers, photos, shortcuts |
-| P7xxZM | P750ZM, P770ZM | Service manuals |
-| P870 | P870DM, P870KM, P870TM | Service manuals (DM, KM), CPU/GPU/chipset compatibility, photos |
+| P7xxDM/TM | P750DM, P751DM2, P770DM, P775DM2, P751TM, P775TM | Manuels de service, manuel utilisateur, références de pièces, photos, raccourcis |
+| P7xxZM | P750ZM, P770ZM | Manuels de service |
+| P870 | P870DM, P870KM, P870TM | Manuels de service (DM, KM), compatibilité CPU/GPU/chipset, photos |
 
-## I'm looking for…
+## Je cherche…
 
-| Need | File |
+| Besoin | Fichier |
 |---|---|
-| Part number of a fan, battery, keyboard or heatsink | [Part_numbers_P7xxDM_TM.txt](Models/P7xxDM_TM/Part_numbers_P7xxDM_TM.txt) |
-| Which CPUs and GPUs a P870 accepts | [Models/P870/Compatibility_P870*.txt](Models/P870) |
-| A compatible screen panel | [15_inch_panels.txt](Screens/15_inch_panels.txt), [Eurocom_Upgrade_LCD_chart.pdf](Screens/Eurocom_Upgrade_LCD_chart.pdf) |
-| The BIOS chip to flash and its voltage | [Chips_and_voltages.txt](BIOS_VBIOS_EC_Chips/Chips_and_voltages.txt) |
-| The Clevo SubsystemID of an MXM card | [Clevo_SubsystemID.txt](GPU_MXM/SubsystemID/Clevo_SubsystemID.txt) |
-| An MXM heatsink, or the stiffener to 3D print | [GPU_MXM/Cooling](GPU_MXM/Cooling) |
-| The right Realtek audio driver version | [Clevo_audio_driver_versions.txt](%23.Realtek_Audio_Drivers/Clevo_audio_driver_versions.txt) |
-| CPU or GPU reset, recovery mode | [Shortcuts_and_recovery.txt](Models/P7xxDM_TM/Shortcuts_and_recovery.txt) |
+| La référence d'un ventilateur, d'une batterie, d'un clavier, d'un radiateur | [Part_numbers_P7xxDM_TM.txt](Models/P7xxDM_TM/Part_numbers_P7xxDM_TM.txt) |
+| Quels CPU et GPU un P870 accepte | [Models/P870/Compatibility_P870*.txt](Models/P870) |
+| Une dalle compatible | [15_inch_panels.txt](Screens/15_inch_panels.txt), [Eurocom_Upgrade_LCD_chart.pdf](Screens/Eurocom_Upgrade_LCD_chart.pdf) |
+| La puce BIOS à flasher et sa tension | [Chips_and_voltages.txt](BIOS_VBIOS_EC_Chips/Chips_and_voltages.txt) |
+| Le SubsystemID Clevo d'une carte MXM | [Clevo_SubsystemID.txt](GPU_MXM/SubsystemID/Clevo_SubsystemID.txt) |
+| Un radiateur MXM ou le rigidificateur à imprimer | [GPU_MXM/Cooling](GPU_MXM/Cooling) |
+| La version de pilote audio Realtek adaptée | [Clevo_audio_driver_versions.txt](%23.Realtek_Audio_Drivers/Clevo_audio_driver_versions.txt) |
+| Réinitialiser le CPU ou le GPU, mode recovery | [Shortcuts_and_recovery.txt](Models/P7xxDM_TM/Shortcuts_and_recovery.txt) |
 
-## Layout
+## Organisation
 
 ```
 Models/
   P7xxDM_TM/
-    Manuals/                 User manual P7xxTM1 V17.3, service manual P775TM (XMG edition, 2017)
-    Service_Manuals/         P750DM, P770DM, P775DM2, P775TM, split by topic
-    Photos/                  Inside the laptop
-    Part_numbers_P7xxDM_TM.txt  Fans, batteries, screens, keyboards, heatsinks, MXM cards
-    Shortcuts_and_recovery.txt  CPU/GPU reset, recovery mode
+    Manuals/                 Manuel utilisateur P7xxTM1 V17.3, manuel de service P775TM (édition XMG, 2017)
+    Service_Manuals/         P750DM, P770DM, P775DM2, P775TM, découpés par thème
+    Photos/                  Intérieur du portable
+    Part_numbers_P7xxDM_TM.txt  Ventilateurs, batteries, écrans, claviers, radiateurs, cartes MXM
+    Shortcuts_and_recovery.txt  Réinitialisation CPU/GPU, mode recovery
     Motherboard_annotated.png, Keyboard_label_FR*.png
   P7xxZM/
     Service_Manuals/         P750ZM, P770ZM
   P870/
     Service_Manuals/         P870DM, P870KM
     Photos/                  P870 DM, KM, TM
-    Compatibility_P870*.txt  Supported CPU, GPU and chipset (DM, KM, TM)
-CPU/                         TDP, frequencies and tested settings (P751TM, P775TM)
+    Compatibility_P870*.txt  CPU, GPU et chipset pris en charge (DM, KM, TM)
+CPU/                         TDP, fréquences et réglages testés (P751TM, P775TM)
 GPU_MXM/
-  Cooling/                   MXM heatsinks, GTX10/RTX20 stiffener (STL), P870 mounts by GPU series
-  SubsystemID/               Clevo SubsystemIDs of MXM cards, GPU-Z screenshots
+  Cooling/                   Radiateurs MXM, rigidificateur GTX10/RTX20 (STL), montages P870 par série de GPU
+  SubsystemID/               SubsystemID Clevo des cartes MXM, captures GPU-Z
   Photos/
-  RTX2080S_P870_power_issue.txt  RTX 2080 Super shutdowns in the P870 (DrMOS)
-Screens/                     15" panels, Eurocom chart of compatible screens
-BIOS_VBIOS_EC_Chips/         SPI chip references and voltages, BIOS version codes by reseller
+  RTX2080S_P870_power_issue.txt  Arrêts de la RTX 2080 Super dans le P870 (DrMOS)
+Screens/                     Dalles 15", tableau Eurocom des écrans compatibles
+BIOS_VBIOS_EC_Chips/         Références et tensions des puces SPI, codes de version BIOS par revendeur
 Software/
   Community_Windows/         ClevoFanControl, ClevoRGBControl, ClevoLEDKeyboardControl, LED Manager
-  Obsidian/                  Obsidian software (activation server is offline)
-#.Realtek_Audio_Drivers/     Realtek audio drivers, one folder per version
+  Obsidian/                  Logiciels Obsidian (serveur d'activation hors service)
+#.Realtek_Audio_Drivers/     Pilotes audio Realtek, un dossier par version
 ```
 
-Each service manual is split into 6 files named `Model-Topic.pdf`: Preface, Introduction, Disassembly, Part_List, Schematics, BIOS. The schematics are therefore in `Model-Schematics.pdf`.
+Les manuels de service sont découpés en 6 fichiers par modèle, nommés `Modèle-Thème.pdf` : Preface, Introduction, Disassembly, Part_List, Schematics, BIOS. Le schéma électrique est donc dans `Modèle-Schematics.pdf`.
 
-## Downloading
+## Télécharger le dépôt
 
-The repository is about 3.9 GB, including 3.3 GB of Realtek drivers and 390 MB of software.
+Le dépôt pèse environ 3,9 Go, dont 3,3 Go de pilotes Realtek et 390 Mo de logiciels.
 
-Two Realtek installers (`8186.exe`, `R283.exe`) are stored with [Git LFS](https://git-lfs.com). Without Git LFS, these two files are only small pointer files. Install it before cloning:
+Deux installateurs Realtek (`8186.exe`, `R283.exe`) sont stockés avec [Git LFS](https://git-lfs.com). Sans Git LFS, ces deux fichiers ne sont que des pointeurs de quelques octets. Installez-le avant de cloner :
 
 ```
 git lfs install
 git clone https://github.com/Alfly-Alyx/Clevo_Computers_Informations_and_documentations
 ```
 
-To get only the documentation, without the drivers and software:
+Pour ne récupérer que la documentation, sans les pilotes ni les logiciels :
 
 ```
 git clone --filter=blob:none --sparse https://github.com/Alfly-Alyx/Clevo_Computers_Informations_and_documentations
@@ -79,22 +79,22 @@ cd Clevo_Computers_Informations_and_documentations
 git sparse-checkout set Models GPU_MXM Screens CPU BIOS_VBIOS_EC_Chips
 ```
 
-For a single file, GitHub's "Download raw file" button is enough.
+Pour un seul fichier, le bouton « Download raw file » de GitHub suffit.
 
-## Disclaimer
+## Avertissement
 
-This information comes from various sources and is not all verified. Files that contain guesses say so (for example the BIOS version suffixes). Flashing a BIOS, VBIOS or EC, or swapping the CPU or GPU, can leave the laptop unusable. Check the chip voltage before connecting a programmer: some chips run at 1.8 V.
+Ces informations viennent de sources diverses et ne sont pas toutes vérifiées. Les fichiers qui contiennent des hypothèses le signalent (par exemple les suffixes de version BIOS). Flasher un BIOS, un VBIOS ou un EC, ou changer de CPU ou de GPU, peut rendre le portable inutilisable. Vérifiez la tension de la puce avant de brancher un programmateur : certaines puces sont en 1,8 V.
 
-This repository is not affiliated with Clevo or with the resellers mentioned. Manuals and software remain the property of their authors.
+Ce dépôt n'est affilié ni à Clevo ni aux revendeurs cités. Les manuels et logiciels restent la propriété de leurs auteurs.
 
-## Sources and credits
+## Sources et remerciements
 
-Service manuals: ManualsLib and XMG. Screen chart: Eurocom. Community information: ViktorV (RTX 2080 Super in the P870), MrFoxRox (BIOS version codes), Cicichen (RTX 40 MXM heatsinks). The tools in `Software/Community_Windows` belong to their respective authors.
+Manuels de service : ManualsLib et XMG. Tableau des écrans : Eurocom. Informations communautaires : ViktorV (RTX 2080 Super dans le P870), MrFoxRox (codes de version BIOS), Cicichen (radiateurs MXM RTX 40). Les logiciels de `Software/Community_Windows` sont l'œuvre de leurs auteurs respectifs.
 
-## Contributing
+## Contribuer
 
-Pull requests are welcome: part numbers, disassembly photos, tested compatibility, missing manuals. A few conventions:
+Les pull requests sont les bienvenues : références de pièces, photos de démontage, compatibilités testées, manuels manquants. Quelques conventions :
 
-- file and folder names in English, without spaces where possible;
-- one note per topic, as a `.txt` file, stating the source and what was or was not tested;
-- a service manual goes in `Models/<Series>/Service_Manuals/<Model>/`, split into the 6 topics above.
+- noms de fichiers et de dossiers en anglais, sans espaces si possible ;
+- une note par sujet, au format `.txt`, en précisant la source et ce qui a été testé ou non ;
+- un manuel de service se range dans `Models/<Série>/Service_Manuals/<Modèle>/`, découpé selon les 6 thèmes ci-dessus.
