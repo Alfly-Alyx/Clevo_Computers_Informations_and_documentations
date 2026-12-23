@@ -1,0 +1,3 @@
+Intel 8th/9th gen
+Nvidia 10Series/20Series. 10Series SLI capable. 20Series SLI incapable
+Chipset Z370

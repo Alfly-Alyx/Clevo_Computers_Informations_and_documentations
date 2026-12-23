@@ -1,0 +1,7 @@
+To restart press and hold the power button while holding down the Fn + D key combination (for the CPU reset
+or Fn + G for the GPU reset).
+
+FN + B (recovery mode) 
+mode recovery (Ctrl + Home)
+
+P775 BIOS chip is MX25L6473F, U16 25B64CS16 (3.3V)
